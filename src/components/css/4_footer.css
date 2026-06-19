@@ -1,0 +1,146 @@
+/* ===== 4. FOOTER ===== */
+.site-footer {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(170px, 1fr) minmax(230px, 1.1fr) minmax(220px, 1.2fr);
+  gap: 28px;
+  padding: 34px 8vw;
+  color: #ffffff;
+  background:
+    linear-gradient(rgba(6, 16, 56, 0.87), rgba(6, 16, 56, 0.95)),
+    url("/assets/pokemon-reference.png") center bottom / cover;
+}
+
+.footer-links {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.footer-links a {
+  width: max-content;
+  border-bottom: 2px solid transparent;
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ffd12f;
+  border-bottom-color: #ffd12f;
+}
+
+.footer-brand {
+  display: grid;
+  place-items: center;
+  gap: 18px;
+  border-left: 1px solid rgba(255, 255, 255, 0.34);
+  border-right: 1px solid rgba(255, 255, 255, 0.34);
+}
+
+.social-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-row a {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.22);
+  text-decoration: none;
+}
+
+.social-row a:nth-child(1) { background: linear-gradient(135deg, #1877f2, #0a46a0); }
+.social-row a:nth-child(2) { background: linear-gradient(135deg, #feda75, #d62976 55%, #4f5bd5); }
+.social-row a:nth-child(3) { background: #ff0000; }
+.social-row a:nth-child(4) { background: linear-gradient(135deg, #00f2ea, #ff0050); }
+.social-row a:nth-child(5) { background: #050505; }
+
+.footer-logo .brand-main { font-size: 34px; }
+
+/* brand styles (footer context) */
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  line-height: 0.84;
+  transform: rotate(-5deg);
+  text-decoration: none;
+}
+
+.brand-main {
+  color: #ffd12f;
+  font-size: 32px;
+  font-weight: 900;
+  text-shadow:
+    2px 2px 0 #2255b8,
+    -1px -1px 0 #2255b8,
+    0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.brand-sub {
+  margin-top: 2px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  text-shadow: 2px 2px 0 #2255b8;
+}
+
+.company {
+  text-align: center;
+}
+
+.company h2 {
+  margin: 8px 0;
+  font-size: 27px;
+}
+
+.company p {
+  margin: 0;
+  font-weight: 800;
+}
+
+@media (max-width: 980px) {
+  .site-footer { grid-template-columns: 1fr 1fr; }
+  .footer-brand { border: 0; }
+}
+
+@media (max-width: 680px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer-links a { margin: 0 auto; }
+}
+
+/* Internal footer navigation links */
+.footer-internal-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.footer-internal-links a {
+  color: #ffd12f;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: border-color 150ms ease;
+}
+
+.footer-internal-links a:hover {
+  border-bottom-color: #ffd12f;
+}

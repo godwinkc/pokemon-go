@@ -1,0 +1,89 @@
+/* ===== 6. SPACE SHOWROOM ===== */
+.space-page {
+  min-height: calc(100vh - 84px);
+  background: linear-gradient(180deg, #04071a 0%, #07143a 50%, #0b1c55 100%);
+  color: #fff;
+}
+
+.space-hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.space-hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(34px, 5vw, 56px);
+  font-weight: 900;
+  color: #ffd12f;
+  text-shadow: 0 0 24px rgba(255, 209, 47, 0.5);
+}
+
+.space-hero p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.82;
+  letter-spacing: 0.02em;
+}
+
+.space-grid-section {
+  padding: 20px 20px 40px;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+.space-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.galaxy-item {
+  background: linear-gradient(135deg, rgba(255,255,255,0.09), rgba(255,255,255,0.04));
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.galaxy-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 209, 47, 0.4);
+}
+
+.galaxy-icon {
+  font-size: 54px;
+  margin-bottom: 14px;
+  line-height: 1;
+}
+
+.galaxy-name {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 900;
+  color: #ffd12f;
+}
+
+.galaxy-stat {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.76;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.space-home-link {
+  text-align: center;
+  padding: 20px 20px 50px;
+}
+
+@media (max-width: 980px) {
+  .space-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 680px) {
+  .space-grid { grid-template-columns: 1fr; }
+}
